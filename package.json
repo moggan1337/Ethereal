@@ -1,0 +1,36 @@
+{
+  "name": "ethereal",
+  "version": "1.0.0",
+  "description": "Distributed Stream Processing with Exactly-Once Semantics",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "benchmark": "node dist/benchmark.js",
+    "example": "node dist/examples/word-count.js"
+  },
+  "keywords": [
+    "streaming",
+    "distributed",
+    "exactly-once",
+    "stream-processing",
+    "chandy-lamport",
+    "watermarks",
+    "flink",
+    "kafka"
+  ],
+  "author": "moggan1337",
+  "license": "MIT",
+  "dependencies": {
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^9.0.0",
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "@types/jest": "^29.0.0"
+  }
+}
