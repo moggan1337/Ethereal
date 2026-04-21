@@ -1,5 +1,7 @@
 # Ethereal - Distributed Stream Processing with Exactly-Once Semantics
 
+[![CI](https://github.com/moggan1337/Ethereal/actions/workflows/ci.yml/badge.svg)](https://github.com/moggan1337/Ethereal/actions/workflows/ci.yml)
+
 <div align="center">
 
 ![Ethereal Logo](https://img.shields.io/badge/Ethereal-Stream%20Processing-blue?style=for-the-badge)
@@ -14,6 +16,24 @@
 </div>
 
 ---
+
+## 🎬 Demo
+![Ethereal Demo](demo.gif)
+
+*Exactly-once stream processing with checkpointing*
+
+## Screenshots
+| Component | Preview |
+|-----------|---------|
+| Stream Graph | ![graph](screenshots/stream-graph.png) |
+| Checkpoint Visual | ![checkpoint](screenshots/checkpoint.png) |
+| Latency Metrics | ![latency](screenshots/latency.png) |
+
+## Visual Description
+Stream graph displays operators as nodes with data flow connections. Checkpoint visualization shows Chandy-Lamport snapshot markers. Latency metrics present end-to-end processing times with percentiles.
+
+---
+
 
 ## Table of Contents
 
